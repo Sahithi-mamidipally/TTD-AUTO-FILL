@@ -13,4 +13,4 @@ TTD receives them when you submit it, under TTD's own policies.
 **Deletion:** details are deleted when you click Clear, close the last TTD tab,
 close the browser, or disable or remove the extension.
 
-**Contact:** your-email@example.com
+**Contact:** ttd-auto@gmail.com
