@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "description": "Fill pilgrim details on the TTD booking form.",
   "permissions": ["storage", "scripting"],
-  "host_permissions": ["https://ttdevasthanams.ap.gov.in/*", "http://127.0.0.1/*"],
+  "host_permissions": ["https://ttdevasthanams.ap.gov.in/*", "https://ttd-auto-fill.onrender.com/*", "http://127.0.0.1/*"],
   "action": { "default_popup": "popup.html" },
   "background": { "service_worker": "background.js" }
 }
