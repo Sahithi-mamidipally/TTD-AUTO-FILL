@@ -1,0 +1,31 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Practice form</title>
+<style>
+  fieldset div { margin: 8px 0; }
+  ul { display: none; border: 1px solid #999; width: 180px; list-style: none; padding: 4px; }
+  .open + ul { display: block; }
+</style>
+<h2>Practice pilgrim form</h2>
+<div id="rows"></div>
+<script>
+  const drop = (label, options) =>
+    `<div>${label} <input readonly><ul>${options.map(o => `<li>${o}</li>`).join("")}</ul></div>`;
+  for (let i = 1; i <= 2; i++) {
+    rows.innerHTML += `<fieldset><legend>Pilgrim ${i}</legend>
+      <div>Name <input></div>
+      <div>Age <input></div>
+      ${drop("Gender", ["Male", "Female"])}
+      ${drop("Photo ID Proof", ["Aadhaar Card", "Passport"])}
+      <div>Photo ID Number <input></div>
+    </fieldset>`;
+  }
+  document.addEventListener("click", (e) => {
+    if (e.target.matches("input[readonly]")) e.target.classList.add("open");
+    if (e.target.matches("li")) {
+      const input = e.target.parentElement.previousElementSibling;
+      input.value = e.target.textContent;
+      input.classList.remove("open");
+    }
+  });
+</script>
